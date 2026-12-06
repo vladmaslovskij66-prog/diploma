@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Лічильники",
+    "slug": "lichylnyky",
+    "scheme": "lichylnyky",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "ua.maslovskyi.lichylnyky",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Камера потрібна, щоб сфотографувати лічильник і розпізнати показник."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Доступ до фото потрібен, щоб вибрати знімок лічильника з галереї."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#1F6FB2"
+        }
+      ]
+    ]
+  }
+}
